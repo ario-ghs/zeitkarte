@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,6 +12,15 @@
 <meta property="og:title" content="Zeitkarte – Arbeitszeit erfassen">
 <meta property="og:description" content="Kostenlos, ohne Konto, ohne Cloud. Bald verfügbar.">
 <meta property="og:image" content="https://zeitkarte.com/icon-512.png">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('zk-lang'); } catch (e) {}
+    var lang = saved || ((navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
+    document.documentElement.lang = lang;
+    document.documentElement.setAttribute('data-lang', lang);
+  })();
+</script>
 <style>
   *{box-sizing:border-box}
   html,body{margin:0}
@@ -20,7 +29,17 @@
     font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
     background:#F4F6F3;color:#12211F;line-height:1.5;
   }
-  main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 20px}
+  html[data-lang="de"] [data-l="en"],
+  html[data-lang="en"] [data-l="de"]{display:none}
+  header{display:flex;justify-content:flex-end;padding:16px 20px 0}
+  .lang{display:inline-flex;background:#FFFFFF;border:1px solid #D5DBD6;border-radius:999px;padding:3px}
+  .lang button{
+    font:inherit;font-size:14px;font-weight:600;border:0;background:transparent;color:#3D4B48;
+    min-width:48px;min-height:36px;border-radius:999px;cursor:pointer;padding:0 12px
+  }
+  .lang button[aria-pressed="true"]{background:#0E6B5F;color:#FFFFFF}
+  .lang button:focus-visible{outline:2px solid #0E6B5F;outline-offset:2px}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 20px 48px}
   .wrap{max-width:640px;width:100%;text-align:center}
   .brand{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:40px}
   .brand svg{width:56px;height:56px}
@@ -28,14 +47,19 @@
   .badge{display:inline-block;padding:6px 14px;border-radius:999px;background:#E3EFEC;color:#0B5A50;font-weight:600;font-size:14px;margin-bottom:20px}
   h1{font-size:clamp(30px,6vw,46px);line-height:1.15;letter-spacing:-0.02em;margin:0 0 16px}
   .lead{font-size:18px;color:#33433F;margin:0 auto 36px;max-width:520px}
-  ul{list-style:none;padding:0;margin:0 auto 40px;display:grid;gap:12px;max-width:420px;text-align:left}
+  ul{list-style:none;padding:0;margin:0 auto;display:grid;gap:12px;max-width:420px;text-align:left}
   li{display:flex;gap:12px;align-items:flex-start;background:#FFFFFF;border:1px solid #E1E6E2;border-radius:14px;padding:14px 16px;font-size:16px}
   li svg{flex-shrink:0;width:22px;height:22px;margin-top:1px}
-  .en{font-size:14px;color:#4A5754;margin:0}
   footer{padding:24px 20px;text-align:center;font-size:13px;color:#4A5754}
 </style>
 </head>
 <body>
+<header>
+  <div class="lang" role="group" aria-label="Sprache / Language">
+    <button type="button" data-set="de" aria-pressed="true">DE</button>
+    <button type="button" data-set="en" aria-pressed="false">EN</button>
+  </div>
+</header>
 <main>
   <div class="wrap">
     <div class="brand">
@@ -49,19 +73,59 @@
       <span>Zeitkarte</span>
     </div>
 
-    <div class="badge">Bald verfügbar</div>
-    <h1>Arbeitszeit erfassen – einfach, kostenlos, ohne Anmeldung.</h1>
-    <p class="lead">Ein- und ausstempeln, Pausen festhalten und immer wissen, wie viele Stunden du gearbeitet hast. Direkt auf deinem Handy.</p>
+    <div class="badge"><span data-l="de">Bald verfügbar</span><span data-l="en">Coming soon</span></div>
+    <h1>
+      <span data-l="de">Arbeitszeit erfassen – einfach, kostenlos, ohne Anmeldung.</span>
+      <span data-l="en">Track your working hours – simple, free, no sign-up.</span>
+    </h1>
+    <p class="lead">
+      <span data-l="de">Ein- und ausstempeln, Pausen festhalten und immer wissen, wie viele Stunden du gearbeitet hast. Direkt auf deinem Handy.</span>
+      <span data-l="en">Clock in and out, record your breaks, and always know how many hours you have worked. Right on your phone.</span>
+    </p>
 
     <ul>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Stempeln mit einem Tipp</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Pausen und Arbeitszeit auf einen Blick</li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kein Konto, keine Cloud – deine Daten bleiben auf deinem Handy</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        <span data-l="de">Stempeln mit einem Tipp</span><span data-l="en">Clock in with one tap</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        <span data-l="de">Pausen und Arbeitszeit auf einen Blick</span><span data-l="en">Breaks and working time at a glance</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        <span data-l="de">Kein Konto, keine Cloud – deine Daten bleiben auf deinem Handy</span><span data-l="en">No account, no cloud – your data stays on your phone</span></li>
     </ul>
-
-    <p class="en" lang="en">Coming soon: simple, free work-time tracking for your phone. No account, no cloud.</p>
   </div>
 </main>
 <footer>© 2026 Zeitkarte</footer>
+<script>
+  (function () {
+    var text = {
+      de: {
+        title: 'Zeitkarte – Arbeitszeit erfassen, kostenlos & ohne Anmeldung',
+        desc: 'Zeitkarte: Arbeitszeit und Pausen direkt auf dem Handy erfassen – kostenlos, ohne Konto, ohne Cloud. Bald verfügbar.'
+      },
+      en: {
+        title: 'Zeitkarte – Track your working hours, free & no sign-up',
+        desc: 'Zeitkarte: track your working hours and breaks right on your phone – free, no account, no cloud. Coming soon.'
+      }
+    };
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('.lang button');
+    function apply(lang) {
+      root.lang = lang;
+      root.setAttribute('data-lang', lang);
+      document.title = text[lang].title;
+      document.querySelector('meta[name="description"]').setAttribute('content', text[lang].desc);
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-set') === lang ? 'true' : 'false');
+      }
+    }
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        var lang = this.getAttribute('data-set');
+        try { localStorage.setItem('zk-lang', lang); } catch (e) {}
+        apply(lang);
+      });
+    }
+    apply(root.getAttribute('data-lang') === 'en' ? 'en' : 'de');
+  })();
+</script>
 </body>
 </html>
