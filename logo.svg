@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Zeitkarte">
+<rect x="12" y="5" width="40" height="54" rx="7" fill="#0E6B5F"/>
+<circle cx="32" cy="31" r="12" fill="none" stroke="#FFFFFF" stroke-width="2.6"/>
+<path d="M32 20.6V22.4M42.4 31H40.6M32 41.4V39.6M21.6 31H23.4" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M28.72 26H37L27 36H35.28" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M25.4 26L29.32 24.6V27.4Z M38.6 36L34.68 34.6V37.4Z" fill="#FFFFFF"/>
+<circle cx="32" cy="31" r="2" fill="#E9A23B"/>
+<path d="M20 49H44M20 54H36" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
