@@ -4,7 +4,7 @@ Simple, free work-time tracking for your phone. Clock in and out with one tap, r
 
 **Website:** https://zeitkarte.com
 
-> **Status:** first public test version. The app is at https://zeitkarte.com/app/ and the home page is still a "coming soon" page.
+> **Status:** first public version. The website is at https://zeitkarte.com (German) and https://zeitkarte.com/en/ (English); the app is at https://zeitkarte.com/app/.
 
 ## The app
 
@@ -29,7 +29,13 @@ The simple, free Zeitkarte app runs in the browser and can be installed on the p
 
 | File | Purpose |
 |---|---|
-| `index.html` | The "coming soon" page in German and English (DE/EN switch) |
+| `index.html` | Website home page in German |
+| `en/index.html` | Website home page in English |
+| `impressum/index.html` | Legal notice (Impressum, German) |
+| `datenschutz/index.html` | Privacy policy (Datenschutzerklärung, German) |
+| `assets/site.css` | Website styles |
+| `assets/app-*.png`, `assets/app-*.webp` | App screenshots used on the website |
+| `sitemap.xml`, `robots.txt` | Help search engines find the pages |
 | `app/index.html` | The Zeitkarte app |
 | `app/manifest.json`, `app/sw.js` | Make the app installable and let it work offline |
 | `app/jspdf.umd.min.js`, `app/jspdf.plugin.autotable.min.js` | PDF libraries ([jsPDF](https://github.com/parallax/jsPDF), [jsPDF-AutoTable](https://github.com/simonbengtsson/jsPDF-AutoTable), MIT) |
@@ -44,10 +50,11 @@ The simple, free Zeitkarte app runs in the browser and can be installed on the p
 
 All app data is stored **only on your phone**. Nothing is sent to a server, and there is no account. If you uninstall the app or clear the browser data, your data is deleted, so save a backup regularly.
 
-The pages load no external fonts, scripts, or trackers and sets no cookies. It uses only the fonts already on your device. If you pick a language, that choice is saved only in your own browser.
+The pages load no external fonts, scripts, or trackers and set no cookies. It uses only the fonts already on your device. If you pick a language, that choice is saved only in your own browser.
 
 ## Changelog
 
+- **Website 1.0:** full website in German and English (features, how it works, privacy, price, FAQ), plus Impressum and Datenschutz pages; replaces the coming soon page.
 - **App 1.0:** first version of the simple Zeitkarte app: Today page, month overview, day editing, night shifts, PDF timesheet, break reminders, backup and restore, German and English
 - **English version:** DE/EN language switch; the page opens in German or English based on the browser language and remembers your choice
 - **Coming soon page:** first version of zeitkarte.com with the new Zeitkarte logo, app icon, and favicon

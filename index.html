@@ -1,158 +1,264 @@
 <!doctype html>
-<html lang="de" data-lang="de">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zeitkarte – Arbeitszeit erfassen, kostenlos &amp; ohne Anmeldung</title>
-<meta name="description" content="Zeitkarte: Arbeitszeit und Pausen direkt auf dem Handy erfassen – kostenlos, ohne Konto, ohne Cloud. Bald verfügbar.">
+<meta name="description" content="Arbeitszeit und Pausen direkt auf dem Handy erfassen. Stundenzettel als PDF für den Chef. Kostenlos, ohne Konto, Daten bleiben auf deinem Gerät.">
 <meta name="theme-color" content="#0E6B5F">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="Zeitkarte – Arbeitszeit erfassen">
-<meta property="og:description" content="Kostenlos, ohne Konto, ohne Cloud. Bald verfügbar.">
+<link rel="canonical" href="https://zeitkarte.com/">
+<link rel="alternate" hreflang="de" href="https://zeitkarte.com/">
+<link rel="alternate" hreflang="en" href="https://zeitkarte.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://zeitkarte.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Zeitkarte – Arbeitszeit erfassen, kostenlos &amp; ohne Anmeldung">
+<meta property="og:description" content="Arbeitszeit und Pausen direkt auf dem Handy erfassen. Stundenzettel als PDF für den Chef. Kostenlos, ohne Konto, Daten bleiben auf deinem Gerät.">
 <meta property="og:image" content="https://zeitkarte.com/icon-512.png">
 <meta property="og:url" content="https://zeitkarte.com/">
 <meta property="og:type" content="website">
-<link rel="canonical" href="https://zeitkarte.com/">
+<meta property="og:locale" content="de_DE">
+<link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "Zeitkarte",
+   "url": "https://zeitkarte.com/",
+   "inLanguage": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Zeitkarte",
+   "url": "https://zeitkarte.com/app/",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "Android, Web",
+   "inLanguage": [
+    "de",
+    "en"
+   ],
+   "description": "Arbeitszeit und Pausen direkt auf dem Handy erfassen. Stundenzettel als PDF für den Chef. Kostenlos, ohne Konto, Daten bleiben auf deinem Gerät.",
+   "image": "https://zeitkarte.com/icon-512.png",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "de",
+   "mainEntity": [
     {
-      "@type": "WebSite",
-      "name": "Zeitkarte",
-      "url": "https://zeitkarte.com/",
-      "inLanguage": ["de", "en"]
+     "@type": "Question",
+     "name": "Kostet Zeitkarte etwas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Alle Funktionen, die du hier siehst, sind kostenlos. Es gibt keine Werbung und kein verstecktes Abo."
+     }
     },
     {
-      "@type": "SoftwareApplication",
-      "name": "Zeitkarte",
-      "url": "https://zeitkarte.com/app/",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Android, Web",
-      "inLanguage": ["de", "en"],
-      "description": "Arbeitszeit und Pausen direkt auf dem Handy erfassen – kostenlos, ohne Konto, ohne Cloud. Stundenzettel als PDF für den Chef.",
-      "image": "https://zeitkarte.com/icon-512.png",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+     "@type": "Question",
+     "name": "Brauche ich ein Konto?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Du öffnest die App und kannst sofort loslegen – ohne E-Mail, ohne Passwort."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wo werden meine Daten gespeichert?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nur auf deinem Handy, im Speicher des Browsers. Zeitkarte schickt deine Arbeitszeiten an keinen Server."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Was passiert bei einem neuen Handy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Speichere in den Einstellungen eine Sicherungsdatei und öffne sie auf dem neuen Handy. Achtung: Wenn du die Browserdaten löschst oder die App entfernst, sind nicht gesicherte Daten weg."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Funktioniert Zeitkarte auf dem iPhone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Zeitkarte ist für Android gemacht. Weil es eine Web-App ist, läuft sie auch in Safari; über „Teilen → Zum Home-Bildschirm“ kannst du sie ablegen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Funktioniert die App ohne Internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Nach dem ersten Öffnen funktioniert Zeitkarte auch offline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wann kommen die Erinnerungen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Erinnerungen an Pausen und den Feierabend erscheinen, solange Zeitkarte auf dem Handy geöffnet ist. Erlaube dafür Benachrichtigungen in den Einstellungen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Wie bekommt mein Chef die Stunden?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Erstelle im Monat den Stundenzettel als PDF und teile ihn per Mail, Messenger oder ausgedruckt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ersetzt Zeitkarte die Zeiterfassung meines Arbeitgebers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nein. Zeitkarte ist deine persönliche Aufzeichnung. Ob dein Arbeitgeber sie akzeptiert, entscheidet er. Zeitkarte ist keine Rechtsberatung."
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
-<script>
-  (function () {
-    var saved = null;
-    try { saved = localStorage.getItem('zk-lang'); } catch (e) {}
-    var lang = saved || ((navigator.language || 'de').toLowerCase().indexOf('de') === 0 ? 'de' : 'en');
-    document.documentElement.lang = lang;
-    document.documentElement.setAttribute('data-lang', lang);
-  })();
-</script>
-<style>
-  *{box-sizing:border-box}
-  html,body{margin:0}
-  body{
-    min-height:100vh;display:flex;flex-direction:column;
-    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-    background:#F4F6F3;color:#12211F;line-height:1.5;
-  }
-  html[data-lang="de"] [data-l="en"],
-  html[data-lang="en"] [data-l="de"]{display:none}
-  header{display:flex;justify-content:flex-end;padding:16px 20px 0}
-  .lang{display:inline-flex;background:#FFFFFF;border:1px solid #D5DBD6;border-radius:999px;padding:3px}
-  .lang button{
-    font:inherit;font-size:14px;font-weight:600;border:0;background:transparent;color:#3D4B48;
-    min-width:48px;min-height:36px;border-radius:999px;cursor:pointer;padding:0 12px
-  }
-  .lang button[aria-pressed="true"]{background:#0E6B5F;color:#FFFFFF}
-  .lang button:focus-visible{outline:2px solid #0E6B5F;outline-offset:2px}
-  main{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 20px 48px}
-  .wrap{max-width:640px;width:100%;text-align:center}
-  .brand{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:40px}
-  .brand svg{width:56px;height:56px}
-  .brand span{font-size:30px;font-weight:700;letter-spacing:-0.02em}
-  .badge{display:inline-block;padding:6px 14px;border-radius:999px;background:#E3EFEC;color:#0B5A50;font-weight:600;font-size:14px;margin-bottom:20px}
-  h1{font-size:clamp(30px,6vw,46px);line-height:1.15;letter-spacing:-0.02em;margin:0 0 16px}
-  .lead{font-size:18px;color:#33433F;margin:0 auto 36px;max-width:520px}
-  ul{list-style:none;padding:0;margin:0 auto;display:grid;gap:12px;max-width:420px;text-align:left}
-  li{display:flex;gap:12px;align-items:flex-start;background:#FFFFFF;border:1px solid #E1E6E2;border-radius:14px;padding:14px 16px;font-size:16px}
-  li svg{flex-shrink:0;width:22px;height:22px;margin-top:1px}
-  footer{padding:24px 20px;text-align:center;font-size:13px;color:#4A5754}
-</style>
+<style>.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;border-radius:10px;z-index:50}.skip:focus{left:8px}</style>
 </head>
 <body>
-<header>
-  <div class="lang" role="group" aria-label="Sprache / Language">
-    <button type="button" data-set="de" aria-pressed="true">DE</button>
-    <button type="button" data-set="en" aria-pressed="false">EN</button>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="5" width="40" height="54" rx="7" fill="#0E6B5F"/><circle cx="32" cy="31" r="12" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M28.72 26H37L27 36H35.28" fill="none" stroke="#fff" stroke-width="2.8" stroke-linejoin="round"/><path d="M20 49H44M20 54H36" stroke="#fff" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/></svg>Zeitkarte</a>
+    <nav class="menu" aria-label="Navigation">
+      <a class="hide-m" href="#funktionen">Funktionen</a><a class="hide-m" href="#so-gehts">So geht’s</a><a class="hide-m" href="#preis">Preis</a><a class="hide-m" href="#faq">FAQ</a>
+      <a class="lang" href="/en/" hreflang="en" lang="en" title="English">EN</a>
+      <a class="btn btn-primary" href="/app/">App öffnen</a>
+    </nav>
   </div>
 </header>
-<main>
+
+<main id="main">
+<section class="hero">
   <div class="wrap">
-    <div class="brand">
-      <svg viewBox="0 0 64 64" aria-hidden="true">
-        <rect x="12" y="5" width="40" height="54" rx="7" fill="#0E6B5F"/>
-        <circle cx="32" cy="31" r="12" fill="none" stroke="#FFFFFF" stroke-width="3"/>
-        <path d="M27 26H37L27 36H37" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="32" cy="31" r="2.2" fill="#E9A23B"/>
-        <path d="M20 49H44M20 54H36" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.6" stroke-linecap="round"/>
-      </svg>
-      <span>Zeitkarte</span>
+    <div>
+      <span class="eyebrow">Kostenlose Zeiterfassung fürs Handy</span>
+      <h1>Arbeitszeit erfassen – <span>einfach auf dem Handy.</span></h1>
+      <p class="lead">Ein Tipp zum Einstempeln, einer für die Pause, einer für den Feierabend. Am Monatsende schickst du deinem Chef den Stundenzettel als PDF.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="/app/">Kostenlos starten</a>
+        <a class="btn btn-ghost" href="#so-gehts">So funktioniert’s</a>
+      </div>
+      <ul class="chips"><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>100 % kostenlos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Ohne Konto</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Daten bleiben auf dem Handy</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Deutsch & Englisch</li></ul>
     </div>
-
-    <div class="badge"><span data-l="de">Bald verfügbar</span><span data-l="en">Coming soon</span></div>
-    <h1>
-      <span data-l="de">Arbeitszeit erfassen – einfach, kostenlos, ohne Anmeldung.</span>
-      <span data-l="en">Track your working hours – simple, free, no sign-up.</span>
-    </h1>
-    <p class="lead">
-      <span data-l="de">Ein- und ausstempeln, Pausen festhalten und immer wissen, wie viele Stunden du gearbeitet hast. Direkt auf deinem Handy.</span>
-      <span data-l="en">Clock in and out, record your breaks, and always know how many hours you have worked. Right on your phone.</span>
-    </p>
-
-    <ul>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-        <span data-l="de">Stempeln mit einem Tipp</span><span data-l="en">Clock in with one tap</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-        <span data-l="de">Pausen und Arbeitszeit auf einen Blick</span><span data-l="en">Breaks and working time at a glance</span></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
-        <span data-l="de">Kein Konto, keine Cloud – deine Daten bleiben auf deinem Handy</span><span data-l="en">No account, no cloud – your data stays on your phone</span></li>
-    </ul>
+    <div class="stage" aria-hidden="false">
+      <div class="phone back"><picture><source srcset="/assets/app-month-de.webp" type="image/webp"><img src="/assets/app-month-de.png" width="390" height="844" alt="Zeitkarte: Monatsübersicht mit Arbeitszeit pro Tag und Woche" loading="lazy" decoding="async"></picture></div>
+      <div class="phone front"><picture><source srcset="/assets/app-today-de.webp" type="image/webp"><img src="/assets/app-today-de.png" width="390" height="844" alt="Zeitkarte: Ansicht „Heute“ mit Uhrzeit, Status und Stempel-Knöpfen" fetchpriority="high" decoding="async"></picture></div>
+    </div>
   </div>
+</section>
+
+<section class="sec" id="funktionen" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Funktionen</span><h2>Alles, was du für deine Stunden brauchst</h2><p>Keine Schulung, kein Einrichten. Öffnen und loslegen.</p></div>
+    <div class="grid3"><article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Stempeln mit einem Tipp</h3><p>Arbeitsbeginn, Pause, Mittagspause und Feierabend. Die App rechnet die Arbeitszeit sofort aus.</p></article><article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><h3>Monatsübersicht</h3><p>Jeder Tag mit Beginn, Ende, Pausen und Arbeitszeit – mit Summen pro Woche und Monat. Urlaub und Krankheit lassen sich eintragen.</p></article><article class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div><h3>Stundenzettel als PDF</h3><p>Ein sauberer Stundenzettel mit Wochensummen und Unterschriftsfeld. Per Mail, WhatsApp oder ausgedruckt an den Chef.</p></article></div>
+  </div>
+</section>
+
+<section class="sec" id="so-gehts" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="how">
+      <div>
+        <div class="sec-head"><span class="eyebrow">So geht’s</span><h2>In drei Schritten zum Stundenzettel</h2></div>
+        <ol class="steps"><li><span class="n">1</span><div><h3>Öffnen & installieren</h3><p>zeitkarte.com/app im Browser öffnen. Auf Android über „Zum Startbildschirm hinzufügen“ wie eine normale App installieren.</p></div></li><li><span class="n">2</span><div><h3>Ein- und ausstempeln</h3><p>Beim Arbeitsbeginn tippen, Pausen markieren, abends Feierabend drücken. Vergessen? Den Tag einfach nachträglich bearbeiten.</p></div></li><li><span class="n">3</span><div><h3>PDF an den Chef</h3><p>Am Monatsende den Stundenzettel erstellen und teilen. Fertig.</p></div></li></ol>
+      </div>
+      <div class="phone-wrap"><div class="phone"><picture><source srcset="/assets/app-month-de.webp" type="image/webp"><img src="/assets/app-month-de.png" width="390" height="844" alt="Zeitkarte: Monatsübersicht mit Arbeitszeit pro Tag und Woche" loading="lazy" decoding="async"></picture></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head"><h2>Durchdacht für den echten Arbeitsalltag</h2></div>
+    <div class="feat"><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Nachtschicht</h3><p>Schichten über Mitternacht werden richtig gerechnet.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></svg>Pausenplan</h3><p>Lege feste Pausen fest. Die App erinnert dich und zeigt, wie lange die Pause noch dauert.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>„Feierabend vergessen?“</h3><p>Ab einer Uhrzeit deiner Wahl erinnert dich Zeitkarte, wenn du noch eingestempelt bist.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>Tage bearbeiten</h3><p>Zeiten korrigieren, Notizen ergänzen, Urlaub oder Krankheit eintragen.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>Sicherung als Datei</h3><p>Speichere eine Sicherungsdatei und stelle sie auf einem neuen Handy wieder her.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 4-2.4M19 13a10 10 0 0 0-2.3-1.6M2 9.5a15 15 0 0 1 5-2.9M22 9.5A15 15 0 0 0 12 6"/><circle cx="12" cy="20" r=".6" fill="#0E6B5F"/></svg>Funktioniert offline</h3><p>Einmal geöffnet, läuft die App auch ohne Internet.</p></div></div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="background:rgba(255,255,255,.1);color:#fff">Datenschutz</span>
+      <h2>Deine Zeiten gehören dir.</h2>
+      <p>Zeitkarte speichert alles nur auf deinem Handy. Es gibt keinen Server, der deine Arbeitszeiten sammelt – wir können sie gar nicht sehen.</p>
+      <p class="hint">Weil die Daten nur auf deinem Gerät liegen, solltest du ab und zu eine Sicherung speichern. Die App erinnert dich freitags daran.</p>
+    </div>
+    <ul class="nolist"><li><svg viewBox="0 0 24 24" fill="none" stroke="#E9A23B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Kein Konto</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#E9A23B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Kein Tracking</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#E9A23B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Keine Cookies</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#E9A23B" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Keine Werbung</li></ul>
+  </div>
+</section>
+
+<section class="sec" id="preis">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Preis</span><h2>Kostenlos. Ohne Haken.</h2><p>Die Grundfunktionen von Zeitkarte sind und bleiben kostenlos.</p></div>
+    <div class="price">
+      <div class="plan">
+        <h3>Zeitkarte</h3>
+        <div class="amount">0 € <small>für immer</small></div>
+        <ul class="ticks"><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Stempeln, Pausen & Feierabend</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Monatsübersicht mit Summen</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Stundenzettel als PDF</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Erinnerungen & Pausenplan</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sicherung & Wiederherstellung</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#0E6B5F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Deutsch & Englisch</li></ul>
+        <a class="btn btn-primary" href="/app/">Jetzt kostenlos starten</a>
+      </div>
+      <div class="soon">
+        <span class="tag">In Planung</span>
+        <h3 style="margin-top:14px">Weitere Funktionen</h3>
+        <p style="color:var(--mute);margin:8px 0 0">Wir arbeiten an Erweiterungen, zum Beispiel:</p>
+        <ul><li>Zusätzliche Auswertungen</li><li>Mehr Export-Möglichkeiten</li><li>Funktionen für kleine Teams</li></ul>
+        <p style="color:var(--mute);font-size:15px;margin:18px 0 0">Was davon kommt und ob es etwas kostet, steht noch nicht fest. Die heutigen Funktionen bleiben kostenlos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head center" style="text-align:center"><h2>Für alle, die ihre Stunden selbst im Blick behalten</h2><p>Zeitkarte ist ein persönliches Werkzeug für Beschäftigte – ideal, wenn du deine Zeiten selbst notieren und abgeben musst.</p></div>
+    <ul class="tags"><li>Minijob</li><li>Teilzeit</li><li>Handwerk</li><li>Gastronomie</li><li>Pflege</li><li>Lager & Logistik</li><li>Reinigung</li><li>Einzelhandel</li></ul>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:24px">
+  <div class="wrap">
+    <div class="sec-head center" style="text-align:center"><span class="eyebrow">FAQ</span><h2>Häufige Fragen</h2></div>
+    <div class="faq"><details><summary>Kostet Zeitkarte etwas?</summary><p>Nein. Alle Funktionen, die du hier siehst, sind kostenlos. Es gibt keine Werbung und kein verstecktes Abo.</p></details><details><summary>Brauche ich ein Konto?</summary><p>Nein. Du öffnest die App und kannst sofort loslegen – ohne E-Mail, ohne Passwort.</p></details><details><summary>Wo werden meine Daten gespeichert?</summary><p>Nur auf deinem Handy, im Speicher des Browsers. Zeitkarte schickt deine Arbeitszeiten an keinen Server.</p></details><details><summary>Was passiert bei einem neuen Handy?</summary><p>Speichere in den Einstellungen eine Sicherungsdatei und öffne sie auf dem neuen Handy. Achtung: Wenn du die Browserdaten löschst oder die App entfernst, sind nicht gesicherte Daten weg.</p></details><details><summary>Funktioniert Zeitkarte auf dem iPhone?</summary><p>Zeitkarte ist für Android gemacht. Weil es eine Web-App ist, läuft sie auch in Safari; über „Teilen → Zum Home-Bildschirm“ kannst du sie ablegen.</p></details><details><summary>Funktioniert die App ohne Internet?</summary><p>Ja. Nach dem ersten Öffnen funktioniert Zeitkarte auch offline.</p></details><details><summary>Wann kommen die Erinnerungen?</summary><p>Erinnerungen an Pausen und den Feierabend erscheinen, solange Zeitkarte auf dem Handy geöffnet ist. Erlaube dafür Benachrichtigungen in den Einstellungen.</p></details><details><summary>Wie bekommt mein Chef die Stunden?</summary><p>Erstelle im Monat den Stundenzettel als PDF und teile ihn per Mail, Messenger oder ausgedruckt.</p></details><details><summary>Ersetzt Zeitkarte die Zeiterfassung meines Arbeitgebers?</summary><p>Nein. Zeitkarte ist deine persönliche Aufzeichnung. Ob dein Arbeitgeber sie akzeptiert, entscheidet er. Zeitkarte ist keine Rechtsberatung.</p></details></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="cta-band">
+    <h2>Bereit für deinen ersten Stempel?</h2>
+    <p>Kostenlos, ohne Konto, in wenigen Sekunden startklar.</p>
+    <a class="btn btn-light" href="/app/">Zeitkarte öffnen</a>
+  </div>
+</section>
 </main>
-<footer>© 2026 Zeitkarte</footer>
-<script>
-  (function () {
-    var text = {
-      de: {
-        title: 'Zeitkarte – Arbeitszeit erfassen, kostenlos & ohne Anmeldung',
-        desc: 'Zeitkarte: Arbeitszeit und Pausen direkt auf dem Handy erfassen – kostenlos, ohne Konto, ohne Cloud. Bald verfügbar.'
-      },
-      en: {
-        title: 'Zeitkarte – Track your working hours, free & no sign-up',
-        desc: 'Zeitkarte: track your working hours and breaks right on your phone – free, no account, no cloud. Coming soon.'
-      }
-    };
-    var root = document.documentElement;
-    var buttons = document.querySelectorAll('.lang button');
-    function apply(lang) {
-      root.lang = lang;
-      root.setAttribute('data-lang', lang);
-      document.title = text[lang].title;
-      document.querySelector('meta[name="description"]').setAttribute('content', text[lang].desc);
-      for (var i = 0; i < buttons.length; i++) {
-        buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-set') === lang ? 'true' : 'false');
-      }
-    }
-    for (var i = 0; i < buttons.length; i++) {
-      buttons[i].addEventListener('click', function () {
-        var lang = this.getAttribute('data-set');
-        try { localStorage.setItem('zk-lang', lang); } catch (e) {}
-        apply(lang);
-      });
-    }
-    apply(root.getAttribute('data-lang') === 'en' ? 'en' : 'de');
-  })();
-</script>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="5" width="40" height="54" rx="7" fill="#0E6B5F"/><circle cx="32" cy="31" r="12" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M28.72 26H37L27 36H35.28" fill="none" stroke="#fff" stroke-width="2.8" stroke-linejoin="round"/><path d="M20 49H44M20 54H36" stroke="#fff" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/></svg>Zeitkarte</a>
+      <p style="color:var(--mute);margin:12px 0 0;max-width:340px">Arbeitszeit erfassen – kostenlos, ohne Konto, direkt auf dem Handy.</p>
+    </div>
+    <div><h4>Produkt</h4><ul><li><a href="/app/">App öffnen</a></li><li><a href="#funktionen">Funktionen</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+    <div><h4>Rechtliches</h4><ul><li><a href="/impressum/">Impressum</a></li><li><a href="/datenschutz/">Datenschutz</a></li></ul></div>
+    <p class="copy">© 2026 Zeitkarte · <a href="/en/">English</a></p>
+  </div>
+</footer>
 </body>
 </html>
