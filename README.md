@@ -54,6 +54,7 @@ The pages load no external fonts, scripts, or trackers and set no cookies. It us
 
 ## Changelog
 
+- **Website 1.0.1:** contact email in the Impressum and Datenschutz pages changed to kontakt@zeitkarte.com
 - **Website 1.0:** full website in German and English (features, how it works, privacy, price, FAQ), plus Impressum and Datenschutz pages; replaces the coming soon page.
 - **App 1.0.1:** "Undo last entry" and "Edit day" buttons now sit side by side
 - **App 1.0:** first version of the simple Zeitkarte app: Today page, month overview, day editing, night shifts, PDF timesheet, break reminders, backup and restore, German and English
